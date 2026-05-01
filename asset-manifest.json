@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/devpulse-internship/static/css/main.f2c994b5.css",
+    "main.js": "/devpulse-internship/static/js/main.1d35247c.js",
+    "index.html": "/devpulse-internship/index.html",
+    "main.f2c994b5.css.map": "/devpulse-internship/static/css/main.f2c994b5.css.map",
+    "main.1d35247c.js.map": "/devpulse-internship/static/js/main.1d35247c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f2c994b5.css",
+    "static/js/main.1d35247c.js"
+  ]
+}
